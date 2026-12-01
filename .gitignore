@@ -1,0 +1,14 @@
+# Compiled program
+svd
+codes/c_main/svd
+*.o
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Unused files
+figs/greyscale/greyscale50
